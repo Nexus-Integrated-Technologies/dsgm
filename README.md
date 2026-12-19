@@ -117,8 +117,9 @@ document integrity.
 
 This work builds conceptually upon the following peer-reviewed research:
 
-**Shapiro, D. (2024).**  
-*Post-Labor Economic Systems and AI Governance.*  
+**Shalaby, A. (2025).**  
+*Digital Sustainable Growth Model (DSGM): Achieving synergy between economy and technology to mitigate AGI risks and address global debt challenges.*  
+Journal of Economy and Technology, 3, 314–332. https://doi.org/10.1016/j.ject.2024.08.003  
 ScienceDirect: https://www.sciencedirect.com/science/article/pii/S2949948824000350
 
 The Digital Sustainable Growth Model represents an **independent extension and
