@@ -115,12 +115,25 @@ document integrity.
 
 ## 📚 Source Attribution
 
-This work builds conceptually upon the following peer-reviewed research:
+This work builds conceptually upon the following peer-reviewed research by
+Ahmed Shalaby, who introduced the Digital Sustainable Growth Model (DSGM) and
+the term Artificial Humanity (AH):
 
-**Shalaby, A. (2025).**  
-*Digital Sustainable Growth Model (DSGM): Achieving synergy between economy and technology to mitigate AGI risks and address global debt challenges.*  
-Journal of Economy and Technology, 3, 314–332. https://doi.org/10.1016/j.ject.2024.08.003  
-ScienceDirect: https://www.sciencedirect.com/science/article/pii/S2949948824000350
+1. **Shalaby, A. (2024).**  
+   *Leveraging the digital sustainable growth model (DSGM) to drive economic growth: Transforming innovation uncertainty into scalable technology.*  
+   Journal of Economy and Technology, 2, 310–321. https://doi.org/10.1016/j.ject.2024.09.003
+2. **Shalaby, A. (2025).**  
+   *Digital Sustainable Growth Model (DSGM): Achieving synergy between economy and technology to mitigate AGI risks and address global debt challenges.*  
+   Journal of Economy and Technology, 3, 314–332. https://doi.org/10.1016/j.ject.2024.08.003  
+   ScienceDirect: https://www.sciencedirect.com/science/article/pii/S2949948824000350
+3. **Shalaby, A. (2025).**  
+   *The end of labor economics as we know it: DSGM and the shift to a 3D economy, a case study of Denmark's transformation into a talent stock market.*  
+   Digital Economy and Sustainable Development, 3, Article 17. https://doi.org/10.1007/s44265-025-00066-5
+
+Bibliographic details checked against Crossref on 2026-12-18. The reference
+list in the v1.0 PDFs predates this check: it lists these papers as
+"Shalaby, M. N., et al." (each has a single author, Ahmed Shalaby) and places
+the third in the Journal of Economy and Technology.
 
 The Digital Sustainable Growth Model represents an **independent extension and
 systems-level synthesis** of the above work. All original structure, models,
