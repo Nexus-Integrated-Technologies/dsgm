@@ -115,12 +115,25 @@ document integrity.
 
 ## 📚 Source Attribution
 
-This work builds conceptually upon the following peer-reviewed research:
+This work builds conceptually upon the following peer-reviewed research by
+Ahmed Shalaby, who introduced the Digital Sustainable Growth Model (DSGM) and
+the term Artificial Humanity (AH):
 
-**Shalaby, A. (2025).**  
-*Digital Sustainable Growth Model (DSGM): Achieving synergy between economy and technology to mitigate AGI risks and address global debt challenges.*  
-Journal of Economy and Technology, 3, 314–332. https://doi.org/10.1016/j.ject.2024.08.003  
-ScienceDirect: https://www.sciencedirect.com/science/article/pii/S2949948824000350
+1. **Shalaby, A. (2024).**  
+   *Leveraging the digital sustainable growth model (DSGM) to drive economic growth: Transforming innovation uncertainty into scalable technology.*  
+   Journal of Economy and Technology, 2, 310–321. https://doi.org/10.1016/j.ject.2024.09.003
+2. **Shalaby, A. (2025).**  
+   *Digital Sustainable Growth Model (DSGM): Achieving synergy between economy and technology to mitigate AGI risks and address global debt challenges.*  
+   Journal of Economy and Technology, 3, 314–332. https://doi.org/10.1016/j.ject.2024.08.003  
+   ScienceDirect: https://www.sciencedirect.com/science/article/pii/S2949948824000350
+3. **Shalaby, A. (2025).**  
+   *The end of labor economics as we know it: DSGM and the shift to a 3D economy, a case study of Denmark's transformation into a talent stock market.*  
+   Digital Economy and Sustainable Development, 3, Article 17. https://doi.org/10.1007/s44265-025-00066-5
+
+Bibliographic details checked against Crossref on 2026-12-18. The reference
+list in the v1.0 PDFs predates this check: it lists these papers as
+"Shalaby, M. N., et al." (each has a single author, Ahmed Shalaby) and places
+the third in the Journal of Economy and Technology.
 
 The Digital Sustainable Growth Model represents an **independent extension and
 systems-level synthesis** of the above work. All original structure, models,
@@ -131,21 +144,24 @@ terminology, and documentation in this repository are authored by
 
 ## 📄 License
 
-© 2025 Billy Coleman III (`prodbybuddha.world.id`)
+© 2025–2026 Billy Coleman III (`prodbybuddha.world.id`)
 
-### Dual License
+DSGM is open. Everything in this repository that Billy Coleman III wrote or
+made is licensed under the **Creative Commons Attribution 4.0 International
+License (CC BY 4.0)**: anyone may share, adapt and build on it, for any
+purpose, including commercially, as long as they give credit.
 
-1. **Non-Commercial License (CC BY-NC-SA 4.0)**  
-   This work is available for **non-commercial use** under the Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.  
-   - You may **share, adapt, and build upon** the work for non-commercial purposes.  
-   - **Attribution is required** to Billy Coleman III (`prodbybuddha.world.id`) and cited sources where applicable.  
-   - Any derivative works must be licensed under the same terms (ShareAlike).  
+- **Attribution is required:** credit Billy Coleman III (`prodbybuddha.world.id`),
+  link to this repository and the license, and say if you changed anything.
+  Suggested form: *Coleman, B. (2025–2026). Digital Sustainable Growth Model
+  (DSGM). https://github.com/Nexus-Integrated-Technologies/dsgm. CC BY 4.0.*
+- **Credit the sources DSGM builds on** where you use them, starting with
+  Ahmed Shalaby's papers (see Source Attribution above).
+- **Provenance is unchanged.** The OpenTimestamps proofs above still prove that
+  the v1.0 PDFs existed in their exact form by Bitcoin block 928091. Opening the
+  license doesn't change authorship or priority.
 
-   Full license: [https://creativecommons.org/licenses/by-nc-sa/4.0/](https://creativecommons.org/licenses/by-nc-sa/4.0/)
-
-2. **Commercial Use Reserved**  
-   Commercial use of DSGM is **prohibited without express permission** from the copyright holder.  
-   - This includes integration into products, services, monetized platforms, consulting, or public-private ventures.  
-   - Interested commercial parties must contact the author to negotiate licensing terms, which may include royalties, equity, or other financial arrangements.  
-
-By using this work, you agree to the terms of this dual-license.
+Full license text: [LICENSE](LICENSE) and
+[creativecommons.org/licenses/by/4.0](https://creativecommons.org/licenses/by/4.0/).
+What the license doesn't cover, and the license history, are in
+[NOTICE.md](NOTICE.md).
